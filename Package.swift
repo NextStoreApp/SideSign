@@ -32,10 +32,10 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/apple/swift-crypto.git",    exact: "4.3.1"),
 
-        .package(url: "https://github.com/mahee96/CodeSignKit.git",   branch: "main"),
-        .package(url: "https://github.com/mahee96/GSACryptoKit.git",  branch: "main"),
-        .package(url: "https://github.com/SideStore/libdeflate",      branch: "master"),
-        .package(url: "https://github.com/mahee96/AnisetteKit.git",   branch: "main"),
+        .package(url: "https://github.com/endomarfan/CodeSignKit.git", revision: "d0c67710fda9a2646b9e829cb2cf443892728371"),
+        .package(url: "https://github.com/endomarfan/GSACryptoKit.git", revision: "eae2590eaf17fe98ce9c76b3ec2bd42b780eb123"),
+        .package(url: "https://github.com/endomarfan/libdeflate.git", revision: "da6c7dae03b78dc71af973664575e4209786fbfe"),
+        .package(url: "https://github.com/endomarfan/AnisetteKit.git", revision: "db8b41022697b6c19be8a5f01a1ce834145a2a26"),
 
 //        .package(name: "CodeSignKit",  path: "../../local/CodeSignKit"),
 //        .package(name: "GSACryptoKit", path: "../../local/GSACryptoKit"),
